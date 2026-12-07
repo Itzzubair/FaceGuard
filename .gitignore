@@ -1,0 +1,14 @@
+# personal / biometric data - stays on this laptop only
+data/
+probe/
+*.npz
+*.jpg
+# model files (download_models.py downloads them again)
+models/
+*.onnx
+# Python / PyCharm
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
